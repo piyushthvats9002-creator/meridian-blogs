@@ -1,0 +1,24 @@
+name: Meridian Scheduled Publishing & Weekly Digest
+
+on:
+  schedule:
+    # Check scheduled articles every 30 minutes (works around Vercel Hobby's daily-only cron limit)
+    - cron: '*/30 * * * *'
+    # Weekly Knowledge Digest every Sunday at 09:00 UTC
+    - cron: '0 9 * * 0'
+  workflow_dispatch:
+
+jobs:
+  run-scheduled-tasks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish due scheduled articles
+        run: |
+          curl -fsS -X POST "${{ secrets.APP_URL }}/api/cron/publish" \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}"
+
+      - name: Send Weekly Digest (Sundays 09:00 UTC or manual trigger)
+        if: github.event.schedule == '0 9 * * 0' || github.event_name == 'workflow_dispatch'
+        run: |
+          curl -fsS -X POST "${{ secrets.APP_URL }}/api/cron/weekly-digest" \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}"

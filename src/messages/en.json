@@ -1,0 +1,113 @@
+{
+  "brand": {
+    "name": "Meridian",
+    "tagline": "Deep Reading, Verified Knowledge & AI-Assisted Inquiry"
+  },
+  "nav": {
+    "home": "Home",
+    "explore": "Explore Blogs",
+    "trending": "Trending",
+    "specialTopics": "Special Topics",
+    "deepAnalysis": "Deep Analysis",
+    "categories": "Categories",
+    "discover": "Discover",
+    "about": "About Us",
+    "compare": "Compare",
+    "admin": "Admin Studio",
+    "searchPlaceholder": "Search articles, topics, or concepts...",
+    "signIn": "Sign In",
+    "signOut": "Sign Out",
+    "account": "Account",
+    "bookmarks": "Saved Articles",
+    "notifications": "Notifications"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "toggleLabel": "Change color theme"
+  },
+  "language": {
+    "selectorLabel": "Select language",
+    "originalLanguageNote": "Original editorial language",
+    "aiTranslatedBadge": "AI-Assisted Translation"
+  },
+  "article": {
+    "minRead": "{minutes} min read",
+    "publishedOn": "Published",
+    "updatedOn": "Updated",
+    "tableOfContents": "On This Page",
+    "references": "References & Sources",
+    "relatedArticles": "Related Reading",
+    "previousArticle": "Previous Article",
+    "nextArticle": "Next Article",
+    "sampleBadge": "Sample Editorial Article",
+    "focusMode": "Focus Mode",
+    "exitFocusMode": "Exit Focus Mode",
+    "listen": "Listen",
+    "stopListening": "Stop Audio",
+    "fontSize": "Text Size",
+    "copyLink": "Copy Link",
+    "linkCopied": "Link Copied",
+    "print": "Print Article",
+    "bookmark": "Save",
+    "bookmarked": "Saved",
+    "like": "Like",
+    "share": "Share",
+    "reportIssue": "Report Inaccuracy",
+    "glossary": "Key Terminology",
+    "timeline": "Historical Timeline"
+  },
+  "callouts": {
+    "highlighted_fact": "Important Fact",
+    "discovery": "Interesting Discovery",
+    "definition": "Important Definition",
+    "did_you_know": "Did You Know?",
+    "research_finding": "Research Finding",
+    "key_takeaways": "Key Takeaways",
+    "statistics": "Important Statistics",
+    "warning": "Important Note",
+    "info": "Context & Information"
+  },
+  "ai": {
+    "summarizeButton": "Summarize with AI",
+    "askButton": "Ask AI",
+    "shortSummary": "Short Summary",
+    "detailedSummary": "Detailed Summary",
+    "mainPoints": "Main Points",
+    "importantFacts": "Important Facts",
+    "keyTakeaways": "Key Takeaways",
+    "askPlaceholder": "Ask a question about this article...",
+    "deepAnalysisTitle": "Deep Analysis Studio",
+    "deepAnalysisSubtitle": "Structured analytical reports distinguishing established knowledge from AI synthesis.",
+    "verifiedLabel": "Established Knowledge",
+    "interpretationLabel": "AI Analytical Interpretation",
+    "quotaExceeded": "AI free-tier capacity is temporarily reached. Cached summaries remain available; please retry shortly.",
+    "notConfigured": "AI features require a server-side API key (GEMINI_API_KEY or GROQ_API_KEY) in .env.local."
+  },
+  "trending": {
+    "today": "Trending Today",
+    "week": "Trending This Week",
+    "popular": "Most Popular",
+    "discussed": "Most Discussed",
+    "recent": "Recently Published",
+    "editorsPicks": "Editor's Picks"
+  },
+  "notifications": {
+    "title": "Email Notification Preferences",
+    "frequency": "Delivery Frequency",
+    "instant": "Instant (New Posts)",
+    "daily": "Daily Digest",
+    "weekly": "Weekly Digest",
+    "paused": "Paused",
+    "unsubscribe": "Unsubscribe"
+  },
+  "common": {
+    "loading": "Loading...",
+    "retry": "Try Again",
+    "emptyState": "No articles found matching your criteria.",
+    "dailyFact": "Daily Interesting Fact",
+    "recentlyViewed": "Recently Viewed",
+    "loginOptional": "No login required to read"
+  }
+}

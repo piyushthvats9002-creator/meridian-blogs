@@ -1,0 +1,113 @@
+{
+  "brand": {
+    "name": "मेरिडियन",
+    "tagline": "गहन पठन, सत्यापित ज्ञान और एआई-सहायता प्राप्त विश्लेषण"
+  },
+  "nav": {
+    "home": "होम",
+    "explore": "लेख एक्सप्लोर करें",
+    "trending": "ट्रेंडिंग",
+    "specialTopics": "विशेष विषय",
+    "deepAnalysis": "गहन विश्लेषण",
+    "categories": "श्रेणियाँ",
+    "discover": "डिस्कवर",
+    "about": "हमारे बारे में",
+    "compare": "तुलना करें",
+    "admin": "एडमिन स्टूडियो",
+    "searchPlaceholder": "लेख, विषय या अवधारणाएँ खोजें...",
+    "signIn": "साइन इन",
+    "signOut": "साइन आउट",
+    "account": "खाता",
+    "bookmarks": "सहेजे गए लेख",
+    "notifications": "सूचनाएँ"
+  },
+  "theme": {
+    "light": "लाइट",
+    "dark": "डार्क",
+    "system": "सिस्टम",
+    "toggleLabel": "रंग थीम बदलें"
+  },
+  "language": {
+    "selectorLabel": "भाषा चुनें",
+    "originalLanguageNote": "मूल संपादकीय भाषा",
+    "aiTranslatedBadge": "एआई-सहायता प्राप्त अनुवाद"
+  },
+  "article": {
+    "minRead": "{minutes} मिनट का पठन",
+    "publishedOn": "प्रकाशित",
+    "updatedOn": "अपडेट किया गया",
+    "tableOfContents": "इस पृष्ठ पर",
+    "references": "संदर्भ और स्रोत",
+    "relatedArticles": "संबंधित लेख",
+    "previousArticle": "पिछला लेख",
+    "nextArticle": "अगला लेख",
+    "sampleBadge": "नमूना संपादकीय लेख",
+    "focusMode": "फोकस मोड",
+    "exitFocusMode": "फोकस मोड बंद करें",
+    "listen": "सुनें",
+    "stopListening": "ऑडियो रोकें",
+    "fontSize": "टेक्स्ट आकार",
+    "copyLink": "लिंक कॉपी करें",
+    "linkCopied": "लिंक कॉपी हो गया",
+    "print": "लेख प्रिंट करें",
+    "bookmark": "सहेजें",
+    "bookmarked": "सहेजा गया",
+    "like": "पसंद करें",
+    "share": "शेयर करें",
+    "reportIssue": "अशुद्धि की रिपोर्ट करें",
+    "glossary": "प्रमुख शब्दावली",
+    "timeline": "ऐतिहासिक समयरेखा"
+  },
+  "callouts": {
+    "highlighted_fact": "महत्वपूर्ण तथ्य",
+    "discovery": "रोचक खोज",
+    "definition": "महत्वपूर्ण परिभाषा",
+    "did_you_know": "क्या आप जानते हैं?",
+    "research_finding": "शोध निष्कर्ष",
+    "key_takeaways": "मुख्य निष्कर्ष",
+    "statistics": "महत्वपूर्ण आँकड़े",
+    "warning": "महत्वपूर्ण सूचना",
+    "info": "संदर्भ और जानकारी"
+  },
+  "ai": {
+    "summarizeButton": "एआई से सारांश लें",
+    "askButton": "एआई से पूछें",
+    "shortSummary": "संक्षिप्त सारांश",
+    "detailedSummary": "विस्तृत सारांश",
+    "mainPoints": "मुख्य बिंदु",
+    "importantFacts": "महत्वपूर्ण तथ्य",
+    "keyTakeaways": "प्रमुख सीख",
+    "askPlaceholder": "इस लेख के बारे में प्रश्न पूछें...",
+    "deepAnalysisTitle": "डीप एनालिसिस स्टूडियो",
+    "deepAnalysisSubtitle": "स्थापित ज्ञान और एआई विश्लेषण को स्पष्ट रूप से अलग करने वाली संरचित रिपोर्ट।",
+    "verifiedLabel": "स्थापित ज्ञान",
+    "interpretationLabel": "एआई विश्लेषणात्मक व्याख्या",
+    "quotaExceeded": "मुफ्त एआई सीमा अस्थायी रूप से पूरी हो गई है। कैश किए गए सारांश उपलब्ध हैं; कृपया थोड़ी देर बाद प्रयास करें।",
+    "notConfigured": "एआई सुविधाओं के लिए .env.local में सर्वर-साइड API कुंजी (GEMINI_API_KEY या GROQ_API_KEY) आवश्यक है।"
+  },
+  "trending": {
+    "today": "आज ट्रेंडिंग",
+    "week": "इस सप्ताह ट्रेंडिंग",
+    "popular": "सर्वाधिक लोकप्रिय",
+    "discussed": "सर्वाधिक चर्चित",
+    "recent": "हाल ही में प्रकाशित",
+    "editorsPicks": "संपादक की पसंद"
+  },
+  "notifications": {
+    "title": "ईमेल सूचना प्राथमिकताएँ",
+    "frequency": "ईमेल आवृत्ति",
+    "instant": "तुरंत (नए लेख)",
+    "daily": "दैनिक सारांश",
+    "weekly": "साप्ताहिक सारांश",
+    "paused": "रोका गया",
+    "unsubscribe": "सदस्यता समाप्त करें"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "retry": "पुनः प्रयास करें",
+    "emptyState": "आपके मानदंडों से मेल खाने वाला कोई लेख नहीं मिला।",
+    "dailyFact": "आज का रोचक तथ्य",
+    "recentlyViewed": "हाल ही में देखे गए",
+    "loginOptional": "पढ़ने के लिए लॉगिन आवश्यक नहीं"
+  }
+}
