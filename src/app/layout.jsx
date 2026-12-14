@@ -46,6 +46,9 @@ export function generateMetadata() {
     twitter: {
       card: 'summary_large_image',
     },
+    verification: {
+      google: "oLh7miz5Ky5F16SWZ9PRrKXVxBMjDeLcimwpj8z-4HM",
+    },
     robots: {
       index: true,
       follow: true,
