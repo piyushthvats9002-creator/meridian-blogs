@@ -46,7 +46,7 @@ export default function Footer({ categories = [] }) {
               <span className="flex h-7 w-7 items-center justify-center rounded-md bg-accent text-white font-serif font-bold">
                 M
               </span>
-              <span className="font-serif text-lg font-bold text-ink">Meridian</span>
+              <span className="font-serif text-lg font-bold text-ink">BlogSlot</span>
             </Link>
             <p className="text-sm leading-relaxed text-ink-secondary">
               An independent editorial publication &amp; knowledge platform combining human-authored
@@ -118,7 +118,7 @@ export default function Footer({ categories = [] }) {
         </div>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-border pt-6 text-xs text-ink-muted">
-          <p>© {new Date().getFullYear()} Meridian Editorial Platform. All articles are human-authored.</p>
+          <p>© {new Date().getFullYear()} BlogSlot Platform. All articles are human-authored.</p>
           <div className="flex items-center gap-4">
             <Link href="/about" className="hover:text-ink">Editorial Policy</Link>
             <Link href="/notifications" className="hover:text-ink">Notification Preferences</Link>

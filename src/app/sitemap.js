@@ -1,8 +1,11 @@
 import prisma from '@/lib/db';
 import { getAppConfig } from '@/lib/env';
 
+export const dynamic = 'force-dynamic';
+
 export default async function sitemap() {
   const { appUrl } = getAppConfig();
+
   const staticPages = [
     '',
     '/explore',

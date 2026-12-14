@@ -62,7 +62,7 @@ export function computeTrendingScores(input) {
  */
 export function createDailyVisitorHash(ip, userAgent, bucketDate) {
   const dateKey = bucketDate || new Date().toISOString().slice(0, 10);
-  const secret = process.env.VIEW_HASH_SECRET || 'meridian-local-dev-hash-salt';
+  const secret = process.env.VIEW_HASH_SECRET || 'BlogSlot-local-dev-hash-salt';
   const payload = `${dateKey}|${ip || 'unknown'}|${(userAgent || 'unknown').slice(0, 120)}`;
   const visitorHash = crypto.createHmac('sha256', secret).update(payload).digest('hex').slice(0, 32);
   return { visitorHash, bucketDate: dateKey };

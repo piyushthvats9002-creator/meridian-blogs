@@ -10,8 +10,8 @@ export default function RecentlyViewedRail() {
 
   useEffect(() => {
     try {
-      setRecent(JSON.parse(localStorage.getItem('meridian-recently-viewed') || '[]'));
-      setSaved(JSON.parse(localStorage.getItem('meridian-saved-articles') || '[]'));
+      setRecent(JSON.parse(localStorage.getItem('BlogSlot-recently-viewed') || '[]'));
+      setSaved(JSON.parse(localStorage.getItem('BlogSlot-saved-articles') || '[]'));
     } catch {
       // Ignore storage errors
     }

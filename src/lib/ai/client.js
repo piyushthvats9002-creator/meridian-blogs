@@ -181,7 +181,7 @@ async function invokeSingleProvider(target, payload) {
       model: target.model,
       extraHeaders: {
         'HTTP-Referer': process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000',
-        'X-Title': process.env.NEXT_PUBLIC_APP_NAME || 'Meridian',
+        'X-Title': process.env.NEXT_PUBLIC_APP_NAME || 'BlogSlot',
       },
     });
   }

@@ -36,7 +36,7 @@ export function preprocessTextForAI(rawText, options = {}) {
   // Step 2: Stash fenced code blocks so indentation & internal spacing stay untouched.
   const codeBlocks = [];
   working = working.replace(FENCED_CODE_REGEX, (match) => {
-    const token = `__MERIDIAN_CODE_BLOCK_${codeBlocks.length}__`;
+    const token = `__BlogSlot_CODE_BLOCK_${codeBlocks.length}__`;
     codeBlocks.push(match.trimEnd());
     return `\n\n${token}\n\n`;
   });
@@ -67,7 +67,7 @@ export function preprocessTextForAI(rawText, options = {}) {
     .trim();
 
   // Step 5: Restore stashed code blocks verbatim.
-  working = working.replace(/__MERIDIAN_CODE_BLOCK_(\d+)__/g, (_, indexStr) => {
+  working = working.replace(/__BlogSlot_CODE_BLOCK_(\d+)__/g, (_, indexStr) => {
     const idx = Number.parseInt(indexStr, 10);
     return codeBlocks[idx] ?? '';
   });

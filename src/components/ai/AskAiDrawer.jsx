@@ -13,7 +13,7 @@ const STARTER_PROMPTS = [
 
 export default function AskAiDrawer({ open, onClose, articleId, articleTitle, articlePlainText }) {
   const locale = useLocale();
-  const storageKey = `meridian-ask-ai:${articleId}`;
+  const storageKey = `BlogSlot-ask-ai:${articleId}`;
   const [messages, setMessages] = useState([]);
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);

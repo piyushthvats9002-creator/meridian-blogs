@@ -28,7 +28,7 @@ export default async function VerifySubscriptionPage({ searchParams }) {
       </h1>
       <p className="text-sm text-ink-secondary">
         {verifiedEmail
-          ? `${verifiedEmail} is now verified and active for your chosen Meridian email updates.`
+          ? `${verifiedEmail} is now verified and active for your chosen BlogSlot email updates.`
           : 'This verification token has already been used or is invalid.'}
       </p>
       <div className="pt-2">

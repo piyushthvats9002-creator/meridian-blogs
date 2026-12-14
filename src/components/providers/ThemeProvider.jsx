@@ -2,7 +2,7 @@
 
 import { createContext, useContext, useEffect, useState } from 'react';
 
-const STORAGE_KEY = 'meridian-theme';
+const STORAGE_KEY = 'BlogSlot-theme';
 const ThemeContext = createContext({
   theme: 'system',
   resolvedTheme: 'light',

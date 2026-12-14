@@ -1,6 +1,6 @@
 export const SUPPORTED_LOCALES = ['en', 'hi'];
 export const DEFAULT_LOCALE = 'en';
-export const LOCALE_COOKIE_NAME = 'MERIDIAN_LOCALE';
+export const LOCALE_COOKIE_NAME = 'BlogSlot_LOCALE';
 
 export const LOCALE_META = {
   en: { code: 'en', label: 'English', nativeLabel: 'English', dir: 'ltr' },

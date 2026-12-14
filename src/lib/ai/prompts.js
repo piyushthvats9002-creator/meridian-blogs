@@ -1,5 +1,5 @@
 /**
- * Structured, anti-fabrication prompt builders for Meridian AI tools.
+ * Structured, anti-fabrication prompt builders for BlogSlot AI tools.
  * Every prompt explicitly prevents hallucinated citations/statistics and
  * distinguishes established knowledge from AI interpretation.
  */

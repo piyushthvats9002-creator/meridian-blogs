@@ -83,7 +83,7 @@ export default function SignInPage() {
         </form>
 
         <p className="text-center text-xs text-ink-secondary">
-          New to Meridian?{' '}
+          New to BlogSlot?{' '}
           <Link href="/sign-up" className="font-semibold text-accent hover:underline">
             Create a free reader account
           </Link>

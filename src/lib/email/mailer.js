@@ -134,8 +134,8 @@ export async function sendDeduplicatedEmail({
   referenceKey,
 }) {
   const provider = (process.env.EMAIL_PROVIDER || 'console').toLowerCase();
-  const fromName = process.env.EMAIL_FROM_NAME || 'Meridian Editorial';
-  const fromAddress = process.env.EMAIL_FROM_ADDRESS || 'noreply@meridian.local';
+  const fromName = process.env.EMAIL_FROM_NAME || 'BlogSlot';
+  const fromAddress = process.env.EMAIL_FROM_ADDRESS || 'noreply@BlogSlot.local';
 
   // Duplicate prevention check
   const existing = await prisma.emailDispatchLog
@@ -164,7 +164,7 @@ export async function sendDeduplicatedEmail({
       await sendViaResend({ to, subject, html, fromName, fromAddress });
     } else {
       status = 'CONSOLE';
-      console.log(`[Meridian Email Preview | ${notificationType}] To: ${to} | Subject: ${subject}`);
+      console.log(`[BlogSlot Email Preview | ${notificationType}] To: ${to} | Subject: ${subject}`);
     }
   } catch (err) {
     status = 'FAILED';

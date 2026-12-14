@@ -1,4 +1,4 @@
-# Meridian — Complete AI-Powered Editorial Blogging Platform
+# BlogSlot Editorial — Complete AI-Powered Editorial Blogging Platform
 
 A full-stack, modern, editorial-grade blogging and knowledge discovery platform built with **Next.js 15 (App Router, JavaScript)**, **React**, **Tailwind CSS**, **PostgreSQL (Neon + Prisma)**, **Better Auth**, **Tiptap**, **Recharts**, and a **centralized free-tier AI gateway** (Google Gemini + Groq + OpenRouter fallback).
 
@@ -54,7 +54,7 @@ npm run db:seed
 
 ### 4. Activate Your Admin Account
 1. Start the app: `npm run dev`
-2. Open `http://localhost:3000/sign-up` and register with your chosen `ADMIN_SEED_EMAIL` (default `admin@meridian.local` — or any email you prefer).
+2. Open `http://localhost:3000/sign-up` and register with your chosen `ADMIN_SEED_EMAIL` (default `admin@BlogSlot Editorial.local` — or any email you prefer).
 3. Promote your account to `ADMIN` once in Prisma Studio (`npm run db:studio` → `users` table → set `role = ADMIN`), then visit `http://localhost:3000/admin`.
 
 ### 5. Run Tests & Production Lighthouse Check

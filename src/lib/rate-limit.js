@@ -43,7 +43,7 @@ export async function checkRateLimit({ bucket, identifier, limit = 15, windowSec
         limiter = new Ratelimit({
           redis,
           limiter: Ratelimit.slidingWindow(limit, `${windowSeconds} s`),
-          prefix: `meridian:rl:${bucket}`,
+          prefix: `BlogSlot:rl:${bucket}`,
         });
         limiters.set(cacheKey, limiter);
       }

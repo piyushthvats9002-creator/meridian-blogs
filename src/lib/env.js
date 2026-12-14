@@ -5,7 +5,7 @@
 
 export function getAppConfig() {
   return {
-    appName: process.env.NEXT_PUBLIC_APP_NAME || 'Meridian',
+    appName: process.env.NEXT_PUBLIC_APP_NAME || 'BlogSlot',
     appTagline:
       process.env.NEXT_PUBLIC_APP_TAGLINE ||
       'Deep Reading, Verified Knowledge & AI-Assisted Inquiry',

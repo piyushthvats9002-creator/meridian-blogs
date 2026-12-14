@@ -32,7 +32,7 @@ export default function ArticleCard({ article, variant = 'standard', priority = 
             />
           ) : (
             <div className="flex h-full w-full items-center justify-center text-ink-muted font-serif text-lg">
-              Meridian Editorial
+              BlogSlot
             </div>
           )}
         </Link>

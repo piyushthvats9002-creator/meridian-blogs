@@ -80,7 +80,7 @@ export default function ArticleReaderShell({
 
     // 2. Save to Recently Viewed in localStorage
     try {
-      const key = 'meridian-recently-viewed';
+      const key = 'BlogSlot-recently-viewed';
       const existing = JSON.parse(localStorage.getItem(key) || '[]');
       const next = [
         {
@@ -96,7 +96,7 @@ export default function ArticleReaderShell({
 
       // Check guest local bookmarks
       if (!session?.user) {
-        const guestSaved = JSON.parse(localStorage.getItem('meridian-saved-articles') || '[]');
+        const guestSaved = JSON.parse(localStorage.getItem('BlogSlot-saved-articles') || '[]');
         if (guestSaved.some((s) => s.slug === article.slug)) setBookmarked(true);
       }
     } catch {
@@ -165,7 +165,7 @@ export default function ArticleReaderShell({
   const handleBookmark = async () => {
     if (!session?.user) {
       try {
-        const key = 'meridian-saved-articles';
+        const key = 'BlogSlot-saved-articles';
         const saved = JSON.parse(localStorage.getItem(key) || '[]');
         const exists = saved.some((s) => s.slug === article.slug);
         const next = exists

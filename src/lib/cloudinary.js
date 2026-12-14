@@ -8,7 +8,7 @@ export function createCloudinaryUploadSignature() {
   const cloudName = process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME?.trim();
   const apiKey = process.env.CLOUDINARY_API_KEY?.trim();
   const apiSecret = process.env.CLOUDINARY_API_SECRET?.trim();
-  const folder = process.env.CLOUDINARY_UPLOAD_FOLDER?.trim() || 'meridian-blog';
+  const folder = process.env.CLOUDINARY_UPLOAD_FOLDER?.trim() || 'BlogSlot-Editorial';
 
   if (!cloudName || !apiKey || !apiSecret) {
     return {

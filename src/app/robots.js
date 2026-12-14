@@ -2,6 +2,7 @@ import { getAppConfig } from '@/lib/env';
 
 export default function robots() {
   const { appUrl } = getAppConfig();
+
   return {
     rules: [
       {

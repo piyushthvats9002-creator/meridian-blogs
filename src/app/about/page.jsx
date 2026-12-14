@@ -15,7 +15,7 @@ export default function AboutPage() {
           Built for clarity, curiosity, and trustworthy knowledge.
         </h1>
         <p className="text-base leading-relaxed text-ink-secondary">
-          Meridian combines the calm readability of a long-form publication with practical AI tools
+          BlogSlot combines the calm readability of a long-form publication with practical AI tools
           designed to help readers understand complex ideas—not replace human authorship.
         </p>
       </header>
